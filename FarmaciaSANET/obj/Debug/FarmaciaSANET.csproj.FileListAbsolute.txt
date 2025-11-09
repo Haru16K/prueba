@@ -1,0 +1,41 @@
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.csproj.AssemblyReference.cache
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Clientes.resources
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Form1.resources
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Properties.Resources.resources
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.csproj.GenerateResource.cache
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.csproj.CoreCompileInputs.cache
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\FarmaciaSANET.exe.config
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\FarmaciaSANET.exe
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\FarmaciaSANET.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaEntidad.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaLogica.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaDatos.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaEntidad.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaLogica.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaDatos.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\Farmacia.6931A201.Up2Date
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.exe
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.exe.config
+C:\Users\Marcelo\Documents\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Mantenedor_Proveedor.resources
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\FarmaciaSANET.exe.config
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\FarmaciaSANET.exe
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\FarmaciaSANET.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaEntidad.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaLogica.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaDatos.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaEntidad.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaLogica.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\bin\Debug\CapaDatos.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.csproj.AssemblyReference.cache
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.exe.config
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Clientes.resources
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Form1.resources
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Mantenedor_Producto.resources
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Mantenedor_Proveedor.resources
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.Properties.Resources.resources
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.csproj.GenerateResource.cache
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.csproj.CoreCompileInputs.cache
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\Farmacia.6931A201.Up2Date
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.exe
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\FarmaciaSANET\obj\Debug\FarmaciaSANET.pdb

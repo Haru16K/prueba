@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8208258-E0CC-4268-B164-70C1DA6A9ED4}|CapaDatos\\CapaDatos.csproj|c:\\users\\cr160\\documents\\moanso\\farmacia sanet\\farmaciasanet\\farmaciasanet\\capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8208258-E0CC-4268-B164-70C1DA6A9ED4}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|c:\\users\\cr160\\documents\\moanso\\farmacia sanet\\farmaciasanet\\farmaciasanet\\farmaciasanet\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|solutionrelative:farmaciasanet\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|c:\\users\\cr160\\documents\\moanso\\farmacia sanet\\farmaciasanet\\farmaciasanet\\farmaciasanet\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|solutionrelative:farmaciasanet\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|c:\\users\\cr160\\documents\\moanso\\farmacia sanet\\farmaciasanet\\farmaciasanet\\farmaciasanet\\mantenedor producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|solutionrelative:farmaciasanet\\mantenedor producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|c:\\users\\cr160\\documents\\moanso\\farmacia sanet\\farmaciasanet\\farmaciasanet\\farmaciasanet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|solutionrelative:farmaciasanet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\farmaciasanet\\mantenedor producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{48B0A9BE-2D85-4A9B-B546-375DF7EDFC7D}|FarmaciaSANET\\FarmaciaSANET.csproj|solutionrelative:farmaciasanet\\mantenedor producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10AF8B8E-77C9-46DF-B543-204CB784B39A}|CapaLogica\\CapaLogica.csproj|C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\capalogica\\logproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10AF8B8E-77C9-46DF-B543-204CB784B39A}|CapaLogica\\CapaLogica.csproj|solutionrelative:capalogica\\logproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Form1.cs",
+              "RelativeDocumentMoniker": "FarmaciaSANET\\Form1.cs",
+              "ToolTip": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Form1.cs",
+              "RelativeToolTip": "FarmaciaSANET\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T17:06:51.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Form1.cs",
+              "RelativeDocumentMoniker": "FarmaciaSANET\\Form1.cs",
+              "ToolTip": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FarmaciaSANET\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T17:06:45.276Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Program.cs",
+              "RelativeDocumentMoniker": "FarmaciaSANET\\Program.cs",
+              "ToolTip": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Program.cs",
+              "RelativeToolTip": "FarmaciaSANET\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T16:52:36.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\CapaDatos\\Conexion.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\CapaDatos\\Conexion.cs",
+              "RelativeToolTip": "CapaDatos\\Conexion.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T16:41:35.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Mantenedor Producto.cs",
+              "DocumentMoniker": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Mantenedor Producto.cs",
+              "RelativeDocumentMoniker": "FarmaciaSANET\\Mantenedor Producto.cs",
+              "ToolTip": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Mantenedor Producto.cs",
+              "RelativeToolTip": "FarmaciaSANET\\Mantenedor Producto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:56:51.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mantenedor Producto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Mantenedor Producto.cs",
+              "RelativeDocumentMoniker": "FarmaciaSANET\\Mantenedor Producto.cs",
+              "ToolTip": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\FarmaciaSANET\\Mantenedor Producto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FarmaciaSANET\\Mantenedor Producto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:10:18.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "logProducto.cs",
+              "DocumentMoniker": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\CapaLogica\\logProducto.cs",
+              "RelativeDocumentMoniker": "CapaLogica\\logProducto.cs",
+              "ToolTip": "C:\\Users\\cr160\\Documents\\Moanso\\Farmacia sanet\\FarmaciaSANET\\FarmaciaSANET\\CapaLogica\\logProducto.cs",
+              "RelativeToolTip": "CapaLogica\\logProducto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:07:23.899Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.csproj.AssemblyReference.cache
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.csproj.CoreCompileInputs.cache
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\bin\Debug\CapaLogica.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\bin\Debug\CapaLogica.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\bin\Debug\CapaDatos.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\bin\Debug\CapaEntidad.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\bin\Debug\CapaDatos.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\bin\Debug\CapaEntidad.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.csproj.Up2Date
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\bin\Debug\CapaLogica.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\bin\Debug\CapaLogica.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\bin\Debug\CapaDatos.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\bin\Debug\CapaEntidad.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\bin\Debug\CapaDatos.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\bin\Debug\CapaEntidad.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.csproj.AssemblyReference.cache
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.csproj.CoreCompileInputs.cache
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.csproj.Up2Date
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaLogica\obj\Debug\CapaLogica.pdb

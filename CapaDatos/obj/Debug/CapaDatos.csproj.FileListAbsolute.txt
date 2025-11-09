@@ -1,0 +1,18 @@
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\bin\Debug\CapaEntidad.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\bin\Debug\CapaEntidad.pdb
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\Marcelo\Documents\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\bin\Debug\CapaEntidad.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\bin\Debug\CapaEntidad.pdb
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\cr160\Documents\Moanso\Farmacia sanet\FarmaciaSANET\FarmaciaSANET\CapaDatos\obj\Debug\CapaDatos.pdb
